@@ -1,0 +1,567 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E VARIÁVEIS DE COR (TEMA ESPORTS DARK NEON)
+   ========================================================================== */
+:root {
+    --bg-primario: #090b10;
+    --bg-secundario: #121622;
+    --bg-card: rgba(18, 22, 34, 0.92);
+    --cor-destaque: #00f0ff;
+    --cor-secundaria: #7000ff;
+    --cor-whatsapp: #25d366;
+    --texto-principal: #e6edf3;
+    --texto-suave: #94a3b8;
+    --borda-neon: rgba(0, 240, 255, 0.3);
+    --fonte-titulo: 'Orbitron', sans-serif;
+    --fonte-corpo: 'Rajdhani', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   ESTILIZAÇÃO DO BODY E BACKGROUND PERSONALIZADO
+   ========================================================================== */
+body {
+    font-family: var(--fonte-corpo);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--texto-principal);
+    background-color: var(--bg-primario);
+    background-image: 
+        radial-gradient(circle at 15% 15%, rgba(112, 0, 255, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(0, 240, 255, 0.15) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 92%;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 3.5rem;
+}
+
+h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.55rem;
+    color: var(--cor-destaque);
+    margin-bottom: 0.4rem;
+}
+
+.subtitulo {
+    color: var(--texto-suave);
+    margin-bottom: 1.5rem;
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================================================== */
+.cabecalho {
+    background-color: rgba(9, 11, 16, 0.95);
+    border-bottom: 1px solid var(--borda-neon);
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.logo span {
+    color: var(--cor-destaque);
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.6);
+}
+
+.menu-nav {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.menu-nav a {
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.menu-nav a:hover {
+    color: var(--cor-destaque);
+}
+
+main {
+    flex: 1;
+    padding: 2.5rem 0;
+}
+
+/* ==========================================================================
+   SEÇÃO 1: PRODUTO EM DESTAQUE, FICHA TÉCNICA E LINKS DE INTERAÇÃO
+   ========================================================================== */
+.banner-texto {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.banner-texto h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+}
+
+.banner-texto mark {
+    background-color: rgba(0, 240, 255, 0.2);
+    color: var(--cor-destaque);
+    padding: 0.1rem 0.5rem;
+    border-radius: 4px;
+}
+
+.banner-texto strong {
+    color: var(--cor-destaque);
+}
+
+.banner-texto em {
+    color: #c084fc;
+}
+
+.card-destaque {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--borda-neon);
+    border-radius: 10px;
+    padding: 1.8rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    align-items: center;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid var(--borda-neon);
+    display: block;
+}
+
+.imagem-destaque figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    color: var(--texto-suave);
+    text-align: center;
+}
+
+.selo-oferta {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-destaque));
+    color: #ffffff;
+    font-family: var(--fonte-titulo);
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.ficha-tecnica h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.35rem;
+    color: #ffffff;
+    margin-bottom: 0.4rem;
+}
+
+.preco-destaque {
+    font-family: var(--fonte-titulo);
+    font-size: 1.6rem;
+    color: var(--cor-destaque);
+    margin-bottom: 1rem;
+}
+
+.preco-destaque small {
+    font-family: var(--fonte-corpo);
+    font-size: 1rem;
+    color: var(--texto-suave);
+}
+
+.ficha-tecnica h4 {
+    color: #ffffff;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.3rem;
+}
+
+/* Lista com marcadores (bullets) estilizados para periféricos */
+.lista-perifericos {
+    margin-left: 1.3rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.lista-perifericos li::marker {
+    color: var(--cor-destaque);
+}
+
+.lista-perifericos strong {
+    color: #ffffff;
+}
+
+.lista-perifericos em {
+    color: var(--cor-destaque);
+    font-style: normal;
+}
+
+/* Links de interação abaixo da ficha técnica */
+.links-interacao {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-link {
+    text-decoration: none;
+    padding: 0.75rem 1.3rem;
+    border-radius: 6px;
+    font-family: var(--fonte-titulo);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.btn-whatsapp {
+    background-color: var(--cor-whatsapp);
+    color: #051b0e;
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+}
+
+.btn-whatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.7);
+}
+
+.btn-suporte {
+    background-color: transparent;
+    color: var(--cor-destaque);
+    border: 1px solid var(--cor-destaque);
+}
+
+.btn-suporte:hover {
+    background-color: rgba(0, 240, 255, 0.12);
+}
+
+/* ==========================================================================
+   SEÇÃO 2: TABELA COMPARATIVA DE PRODUTOS E PREÇOS
+   ========================================================================== */
+.tabela-responsiva {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid var(--borda-neon);
+    background: var(--bg-card);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+}
+
+.tabela-produtos {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabela-produtos caption {
+    padding: 0.9rem;
+    font-family: var(--fonte-titulo);
+    font-size: 0.95rem;
+    color: var(--texto-suave);
+    background-color: rgba(9, 11, 16, 0.8);
+    border-bottom: 1px solid var(--borda-neon);
+}
+
+.tabela-produtos th,
+.tabela-produtos td {
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    vertical-align: middle;
+}
+
+.tabela-produtos th {
+    font-family: var(--fonte-titulo);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: var(--cor-destaque);
+    background-color: rgba(0, 240, 255, 0.06);
+}
+
+.tabela-produtos tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.linha-destaque {
+    background-color: rgba(112, 0, 255, 0.12);
+}
+
+.celula-produto {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.celula-produto img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--borda-neon);
+}
+
+.celula-preco {
+    font-family: var(--fonte-titulo);
+    font-weight: 800;
+    color: var(--cor-destaque);
+    white-space: nowrap;
+}
+
+/* ==========================================================================
+   SEÇÃO 3: FORMULÁRIO, FIELDSETS E BOTÕES DE AÇÃO
+   ========================================================================== */
+.form-pixelgear {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+fieldset {
+    border: 1px solid var(--borda-neon);
+    border-radius: 8px;
+    padding: 1.5rem;
+    background-color: var(--bg-card);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+legend {
+    font-family: var(--fonte-titulo);
+    font-size: 1.05rem;
+    color: var(--cor-destaque);
+    padding: 0 0.8rem;
+    background-color: var(--bg-primario);
+    border: 1px solid var(--borda-neon);
+    border-radius: 4px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.2rem;
+}
+
+.campo-grupo:last-child {
+    margin-bottom: 0;
+}
+
+.campo-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+label, .rotulo-bloco {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--texto-principal);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #0b0e17;
+    border: 1px solid #2d3748;
+    border-radius: 6px;
+    color: #ffffff;
+    font-family: var(--fonte-corpo);
+    font-size: 1.05rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 8px rgba(0, 240, 255, 0.35);
+}
+
+.opcoes-inline {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 0.3rem;
+}
+
+.opcoes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.8rem;
+    margin-top: 0.3rem;
+}
+
+.opcao-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 500;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.opcao-item:hover {
+    border-color: var(--borda-neon);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--cor-destaque);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.upload-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    background-color: #0b0e17;
+    padding: 0.8rem;
+    border: 1px dashed var(--borda-neon);
+    border-radius: 6px;
+}
+
+input[type="file"] {
+    color: var(--texto-suave);
+    font-family: var(--fonte-corpo);
+    flex: 1;
+}
+
+.btn-upload {
+    background-color: #1e293b;
+    color: var(--cor-destaque);
+    border: 1px solid var(--cor-destaque);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-family: var(--fonte-corpo);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-upload:hover {
+    background-color: rgba(0, 240, 255, 0.15);
+}
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 0.85rem 2rem;
+    font-family: var(--fonte-titulo);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-reset {
+    background-color: transparent;
+    color: var(--texto-suave);
+    border: 1px solid #475569;
+}
+
+.btn-reset:hover {
+    color: #ffffff;
+    border-color: #94a3b8;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.btn-orcamento {
+    background: linear-gradient(135deg, var(--cor-destaque), var(--cor-secundaria));
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+}
+
+.btn-orcamento:hover {
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.75);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   RODAPÉ E RESPONSIVIDADE
+   ========================================================================== */
+.rodape {
+    background-color: rgba(9, 11, 16, 0.95);
+    border-top: 1px solid var(--borda-neon);
+    text-align: center;
+    padding: 1.5rem 0;
+    color: var(--texto-suave);
+}
+
+@media (max-width: 768px) {
+    .card-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-linha {
+        grid-template-columns: 1fr;
+    }
+
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    .btn, .btn-link {
+        width: 100%;
+    }
+}

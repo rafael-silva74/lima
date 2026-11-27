@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PixelGear eSports Store - Monte seu PC Gamer personalizado e encontre periféricos de alta performance.">
+    <title>PixelGear eSports Store | Monte seu Setup</title>
+    <!-- Importação de fontes modernas do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Vinculação com a folha de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SEÇÃO DE CABEÇALHO E NAVEGAÇÃO PRINCIPAL -->
+    <header class="cabecalho">
+        <div class="container">
+            <h1 class="logo">PIXEL<span>GEAR</span></h1>
+            <nav aria-label="Menu Principal">
+                <ul class="menu-nav">
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#monte-pc">Monte seu PC</a></li>
+                    <li><a href="#orcamento">Solicitar Orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA -->
+    <main class="container">
+
+        <!-- SEÇÃO DE APRESENTAÇÃO COM TAGS DE MANIPULAÇÃO DE TEXTO -->
+        <section id="destaques" class="banner-intro">
+            <h2>Performance Extrema para <mark>Competidores Reais</mark></h2>
+            <p>
+                Na <strong>PixelGear eSports Store</strong>, cada componente é selecionado para entregar 
+                <em>latência zero</em> e máxima taxa de quadros. Configure sua máquina sob medida ou 
+                envie sua lista de peças para nossa equipe de engenharia.
+            </p>
+        </section>
+
+        <!-- SEÇÃO DO FORMULÁRIO DE PERSONALIZAÇÃO E ORÇAMENTO -->
+        <section id="monte-pc" class="secao-formulario">
+            <h2>Configurador de PC Gamer &amp; Atendimento</h2>
+            <p class="subtitulo">Preencha os campos abaixo para personalizar seu equipamento ou tirar dúvidas técnicas.</p>
+
+            <!-- Formulário estruturado com Fieldsets para organização semântica e acessibilidade -->
+            <form action="#" method="post" enctype="multipart/form-data" class="form-pixelgear">
+
+                <!-- FIELDSET 1: DADOS DE IDENTIFICAÇÃO DO CLIENTE -->
+                <fieldset>
+                    <legend>1. Dados do Jogador (Identificação)</legend>
+
+                    <div class="campo-grupo">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Ex: Lucas Andrade" required>
+                    </div>
+
+                    <div class="campo-linha">
+                        <div class="campo-grupo">
+                            <label for="email">E-mail para Contato:</label>
+                            <input type="email" id="email" name="email" placeholder="jogador@exemplo.com" required>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="telefone">WhatsApp / Telefone:</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- FIELDSET 2: MENU DE SELEÇÃO E OPÇÕES DE HARDWARE (SELECT, RADIO, CHECKBOX) -->
+                <fieldset>
+                    <legend>2. Personalização do PC Gamer</legend>
+
+                    <!-- Menu Dropdown (Select) para escolha da linha base -->
+                    <div class="campo-grupo">
+                        <label for="categoria-pc">Escolha a Categoria Base do Setup:</label>
+                        <select id="categoria-pc" name="categoria_pc" required>
+                            <option value="" disabled selected>-- Selecione o perfil da máquina --</option>
+                            <option value="entry">Pixel Starter (Full HD 144Hz - eSports Competitivo)</option>
+                            <option value="pro">Pixel Pro Arena (Quad HD 240Hz - Streaming &amp; Jogos AAA)</option>
+                            <option value="ultra">Pixel Godlike (4K Ultra Ray Tracing - Workstation &amp; Extreme)</option>
+                            <option value="custom">Projeto Customizado (Water Cooler Custom / Modding)</option>
+                        </select>
+                    </div>
+
+                    <!-- Botões de Rádio (Radio) para escolha única de plataforma de processador -->
+                    <div class="campo-grupo">
+                        <span class="rotulo-bloco">Plataforma de Processador Preferida:</span>
+                        <div class="opcoes-inline">
+                            <label class="opcao-item">
+                                <input type="radio" name="processador" value="amd" checked>
+                                AMD Ryzen (Série X3D / AM5)
+                            </label>
+                            <label class="opcao-item">
+                                <input type="radio" name="processador" value="intel">
+                                Intel Core (Série K / Ultra)
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Caixas de Seleção (Checkbox) para múltiplos adicionais e periféricos -->
+                    <div class="campo-grupo">
+                        <span class="rotulo-bloco">Adicionais e Periféricos eSports:</span>
+                        <div class="opcoes-grid">
+                            <label class="opcao-item">
+                                <input type="checkbox" name="adicionais[]" value="watercooler">
+                                Water Cooler 360mm ARGB
+                            </label>
+                            <label class="opcao-item">
+                                <input type="checkbox" name="adicionais[]" value="monitor240">
+                                Monitor Gamer 240Hz 0.5ms
+                            </label>
+                            <label class="opcao-item">
+                                <input type="checkbox" name="adicionais[]" value="teclado_mecanico">
+                                Teclado Mecânico Switch Magnético
+                            </label>
+                            <label class="opcao-item">
+                                <input type="checkbox" name="adicionais[]" value="mouse_ultralight">
+                                Mouse Wireless Ultralight (49g)
+                            </label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- FIELDSET 3: OBSERVAÇÕES, DÚVIDAS E ENVIO DE ARQUIVOS -->
+                <fieldset id="orcamento">
+                    <legend>3. Detalhes Técnicos, Dúvidas e Anexos</legend>
+
+                    <!-- Textarea para especificações personalizadas ou dúvidas -->
+                    <div class="campo-grupo">
+                        <label for="mensagem">Personalize seu PC ou tire suas dúvidas sobre produtos/serviços:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva jogos que pretende rodar, peças específicas desejadas (ex: RTX 4080, 64GB RAM) ou dúvidas sobre montagem e garantia..."></textarea>
+                    </div>
+
+                    <!-- Campo e botão para envio de arquivos (ex: lista de peças em PDF/imagem) -->
+                    <div class="campo-grupo">
+                        <label for="arquivo-config">Anexar lista de peças, print de carrinho ou projeto (PDF, PNG, JPG):</label>
+                        <div class="upload-box">
+                            <input type="file" id="arquivo-config" name="arquivo_config" accept=".pdf,.png,.jpg,.jpeg,.txt">
+                            <button type="button" class="btn-upload" onclick="document.getElementById('arquivo-config').click()">
+                                Selecionar Arquivo
+                            </button>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- ÁREA DE BOTÕES DE AÇÃO DO FORMULÁRIO -->
+                <div class="acoes-formulario">
+                    <!-- Botão para resetar todos os campos -->
+                    <button type="reset" class="btn btn-reset">Limpar Campos</button>
+                    
+                    <!-- Botão principal para solicitar orçamento -->
+                    <button type="submit" class="btn btn-orcamento">Solicitar Orçamento</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; 2026 <strong>PixelGear eSports Store</strong>. Todos os direitos reservados.</p>
+            <p><small>Hardware de Alta Performance &bull; Código validado W3C HTML5 &amp; CSS3</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>
